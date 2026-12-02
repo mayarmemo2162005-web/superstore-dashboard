@@ -2,7 +2,7 @@
 
 Interactive Streamlit dashboard analyzing Superstore sales (2015–2018).
 
-🔗 **Live App:** (will be added after deployment)
+🔗 **Live App:** [https://superstore-dashboard-mayar.streamlit.app/](https://superstore-dashboard-mayar.streamlit.app/)
 
 ## Screenshots
 
